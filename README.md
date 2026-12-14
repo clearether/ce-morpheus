@@ -116,3 +116,7 @@ pmset -g | grep SleepDisabled    # 1 = ON、0 または行なし = OFF
 以前の README は、ターミナルで `/etc/sudoers.d/ce-morpheus`（UID の付かない名前）を作る手順だった。このファイルが残っていると、その許可で切り替えが成功するため、アプリは新しい設定ファイルを作らない。UID 付きの設定ファイルが無ければ、メニューの「許可設定を削除…」も出ない。アンインストール後も許可が残る。
 
 `ls /etc/sudoers.d/` で `ce-morpheus` という名前のファイルがあれば、中身が自分用の規則であることを確かめてから `sudo rm /etc/sudoers.d/ce-morpheus` で消す。消したあと、UID 付きの設定ファイルが無く、次の切り替えが権限不足で失敗すれば、新しい方式の設定が始まる。
+
+## ライセンス
+
+MIT License。全文は [LICENSE](LICENSE) を参照。アイコン（`Resources/` の画像と `Resources/src/app.svg`）も同じライセンスで扱う。
